@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tim Hortons NJ + PA Development Program — Capital Partner Pitch (May 2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0E2440;
+  --navy-soft: #1A3458;
+  --sand: #FAF6EE;
+  --sand-deep: #F2EBDA;
+  --red: #C8102E;
+  --rule: #B8B0A0;
+  --muted: #5C5042;
+  --ink: #1A1A1A;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  background: #2a2a2a;
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--navy);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+.deck {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 0;
+}
+.slide {
+  background: var(--sand);
+  width: 1280px;
+  min-height: 720px;
+  padding: 64px 72px;
+  margin: 0 auto 24px;
+  position: relative;
+  page-break-after: always;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+}
+.slide.dark { background: var(--navy); color: var(--sand); }
+.slide.dark h1, .slide.dark h2, .slide.dark h3 { color: var(--sand); }
+.slide.dark .footer { color: rgba(250,246,238,0.55); }
+.slide.dark .rule { background: rgba(250,246,238,0.25); }
+
+/* TYPE */
+h1, h2, h3 { font-family: 'Spectral', Georgia, serif; font-weight: 500; color: var(--navy); letter-spacing: -0.01em; }
+h1 { font-size: 56px; line-height: 1.05; }
+h2 { font-size: 38px; line-height: 1.1; margin-bottom: 8px; }
+h3 { font-size: 22px; line-height: 1.2; font-weight: 500; }
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.slide.dark .eyebrow { color: rgba(250,246,238,0.6); }
+.kicker {
+  font-family: 'Spectral', serif;
+  font-style: italic;
+  font-size: 18px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+p { font-size: 15px; line-height: 1.65; color: var(--ink); }
+p.lede { font-size: 19px; line-height: 1.55; color: var(--navy); font-weight: 400; }
+small, .source {
+  font-size: 10.5px;
+  color: var(--muted);
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+.source a { color: var(--muted); text-decoration: underline; text-decoration-color: var(--rule); }
+
+.rule { width: 60px; height: 2px; background: var(--navy); margin-bottom: 28px; }
+.rule-thin { width: 100%; height: 1px; background: var(--rule); margin: 24px 0; }
+
+.footer {
+  position: absolute;
+  bottom: 28px;
+  left: 72px;
+  right: 72px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+}
+.slide-num { font-variant-numeric: tabular-nums; }
+
+/* GRIDS */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 36px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 28px; }
+.grid-5 { display: grid; grid-template-columns: repeat(5,1fr); gap: 18px; }
+
+/* STAT */
+.stat { border-left: 2px solid var(--navy); padding: 4px 0 4px 18px; }
+.stat .num {
+  font-family: 'Spectral', serif;
+  font-size: 42px;
+  line-height: 1;
+  color: var(--navy);
+  font-weight: 500;
+  margin-bottom: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.stat .label {
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+.slide.dark .stat { border-left-color: var(--sand); }
+.slide.dark .stat .num { color: var(--sand); }
+.slide.dark .stat .label { color: rgba(250,246,238,0.65); }
+
+/* TABLE */
+table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--rule); }
+th {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 1.5px solid var(--navy);
+}
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: 600; border-top: 1.5px solid var(--navy); border-bottom: none; padding-top: 14px; }
+
+/* COVER */
+.cover { background: var(--sand); padding: 0; }
+.cover-inner {
+  height: 720px;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  position: relative;
+}
+.cover-left { padding: 80px 60px 80px 80px; display: flex; flex-direction: column; justify-content: space-between; }
+.cover-right {
+  background: var(--navy);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.th-mark {
+  font-family: 'Spectral', serif;
+  font-size: 96px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--red);
+  line-height: 1;
+}
+.cover-title {
+  font-family: 'Spectral', serif;
+  font-size: 52px;
+  line-height: 1.05;
+  font-weight: 400;
+  color: var(--navy);
+  margin-bottom: 24px;
+}
+.cover-sub {
+  font-family: 'Spectral', serif;
+  font-style: italic;
+  font-size: 22px;
+  color: var(--muted);
+  margin-bottom: 48px;
+}
+.cover-meta { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); line-height: 2.0; }
+.cover-meta strong { color: var(--navy); font-weight: 600; }
+
+/* CALLOUT */
+.callout {
+  background: var(--sand-deep);
+  border-left: 3px solid var(--navy);
+  padding: 22px 26px;
+  margin: 12px 0;
+}
+.callout.dark { background: rgba(255,255,255,0.06); border-left-color: var(--sand); }
+.callout p { color: var(--ink); }
+.slide.dark .callout p { color: var(--sand); }
+.callout .label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.slide.dark .callout .label { color: rgba(250,246,238,0.65); }
+
+/* PILL */
+.pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid var(--navy);
+  border-radius: 999px;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+  font-weight: 600;
+}
+.pill.red { border-color: var(--red); color: var(--red); }
+
+/* LIST */
+ul.clean { list-style: none; }
+ul.clean li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14.5px;
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+}
+ul.clean li:last-child { border-bottom: none; }
+ul.clean li .marker {
+  font-family: 'Spectral', serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  min-width: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+ul.bullets { list-style: none; }
+ul.bullets li {
+  padding-left: 18px;
+  position: relative;
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+ul.bullets li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--navy);
+  font-weight: 500;
+}
+.slide.dark ul.bullets li::before { color: var(--sand); }
+
+/* SECTION HEADER */
+.section-header {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  margin-bottom: 44px;
+}
+.section-num {
+  font-family: 'Spectral', serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+/* SCHEMATIC */
+.schematic { font-family: 'Inter', sans-serif; }
+.schematic text { font-size: 11px; fill: var(--navy); }
+.schematic .axis { stroke: var(--rule); stroke-width: 1; }
+.schematic .bar { fill: var(--navy); }
+.schematic .bar.alt { fill: var(--rule); }
+.schematic .label { font-size: 10px; fill: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* PRINT */
+@media print {
+  body { background: white; }
+  .deck { padding: 0; }
+  .slide { box-shadow: none; margin: 0; }
+  @page { size: 1280px 720px; margin: 0; }
+}
+
+/* TOC */
+.toc-item {
+  display: grid;
+  grid-template-columns: 40px 1fr 60px;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14.5px;
+  align-items: baseline;
+}
+.toc-item .n { font-family: 'Spectral', serif; color: var(--muted); font-variant-numeric: tabular-nums; }
+.toc-item .pg { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+
+/* COUNTY MAP-STYLE */
+.county-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 14px; }
+.county-card {
+  border: 1px solid var(--rule);
+  padding: 18px 16px;
+  background: white;
+  position: relative;
+}
+.county-card.has-th { border: 2px solid var(--red); background: var(--sand-deep); }
+.county-card .county-name {
+  font-family: 'Spectral', serif;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.county-card .county-state {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.county-card .county-stat { margin-bottom: 8px; }
+.county-card .county-stat .v { font-family: 'Spectral', serif; font-size: 19px; font-weight: 500; color: var(--navy); font-variant-numeric: tabular-nums; }
+.county-card .county-stat .k { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.county-card .th-tag {
+  position: absolute; top: 10px; right: 10px;
+  font-size: 9px; letter-spacing: 0.1em; font-weight: 700;
+  color: var(--red); text-transform: uppercase;
+}
+
+/* MARGIN UTILS */
+.mt-8 { margin-top: 8px; } .mt-16 { margin-top: 16px; } .mt-24 { margin-top: 24px; }
+.mt-32 { margin-top: 32px; } .mt-40 { margin-top: 40px; } .mt-48 { margin-top: 48px; }
+.mb-8 { margin-bottom: 8px; } .mb-16 { margin-bottom: 16px; } .mb-24 { margin-bottom: 24px; }
+.mb-32 { margin-bottom: 32px; }
+
+/* CITATIONS */
+.citations {
+  position: absolute;
+  bottom: 56px;
+  left: 72px;
+  right: 72px;
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+.citations small { display: block; line-height: 1.7; }
+
+/* SCREEN-ONLY NAV */
+.screen-nav {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: var(--navy);
+  color: var(--sand);
+  padding: 12px 16px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  z-index: 100;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+}
+@media print { .screen-nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="screen-nav">Capital Partner Pitch &middot; v1 May 2026</div>
+<div class="deck">
+
+<!-- ============================================================
+SLIDE 1 — COVER
+============================================================ -->
+<div class="slide cover">
+  <div class="cover-inner">
+    <div class="cover-left">
+      <div>
+        <div class="eyebrow">Confidential — For Capital Partner Review</div>
+        <div class="cover-title">Tim Hortons®<br/>New Jersey &amp; Pennsylvania<br/>Development Program</div>
+        <div class="cover-sub">A 25-store, six-year buildout across five high-density counties — built by an existing Tim Hortons franchisee in good standing.</div>
+      </div>
+      <div class="cover-meta">
+        <div><strong>Sponsor</strong> &nbsp;·&nbsp; Rodriguez · Parkins · Parkins Partnership</div>
+        <div><strong>Geography</strong> &nbsp;·&nbsp; Hudson · Essex · Passaic · Morris (NJ) · Monroe (PA)</div>
+        <div><strong>Capital Stack</strong> &nbsp;·&nbsp; SBA 7(a) leveraged · Equity partner co-invest</div>
+        <div><strong>Date</strong> &nbsp;·&nbsp; May 2026</div>
+      </div>
+    </div>
+    <div class="cover-right">
+      <div class="th-mark">Tim</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+SLIDE 2 — EXECUTIVE SUMMARY
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">01</div>
+    <div>
+      <div class="eyebrow">Executive Summary</div>
+      <h2>The opportunity in one page</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <p class="lede mb-24">Tim Hortons is in the strongest US growth posture it has held in over a decade. RBI added a net 30 US locations in 2025 — the highest gross open-rate since 3G Capital acquired the chain in 2014.<sup>1</sup></p>
+
+      <p class="lede mb-24">RBI's organic 2026 plan calls for just <strong>five new stores in New Jersey and two in Pennsylvania</strong>.<sup>2</sup> A dedicated 25-store partnership across five contiguous, under-served counties gives RBI accelerated capacity in the densest US market without diluting franchisee economics.</p>
+
+      <p class="lede">Today, four of our five target counties have <strong>zero</strong> Tim Hortons presence.<sup>3</sup></p>
+    </div>
+
+    <div>
+      <div class="grid-2 mb-24">
+        <div class="stat"><div class="num">25</div><div class="label">Stores · 2026–2031</div></div>
+        <div class="stat"><div class="num">5</div><div class="label">Counties · NJ + PA</div></div>
+      </div>
+      <div class="grid-2 mb-24">
+        <div class="stat"><div class="num">2.80M</div><div class="label">Combined population<sup>4</sup></div></div>
+        <div class="stat"><div class="num">$92K</div><div class="label">Weighted-avg HHI<sup>4</sup></div></div>
+      </div>
+      <div class="grid-2 mb-24">
+        <div class="stat"><div class="num">$1.188M</div><div class="label">TH US AUV (2024)<sup>5</sup></div></div>
+        <div class="stat"><div class="num">$25M</div><div class="label">Total project cost<sup>•</sup></div></div>
+      </div>
+
+      <div class="callout mt-32">
+        <div class="label">Capital Ask</div>
+        <p><strong>~$3.75M equity</strong> to anchor the 25-store rollout, alongside SBA 7(a) financing per store. Target IRR 22–28%; 7–10 year hold.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small><sup>1</sup> QSR Magazine, "Tim Hortons US Ready to Unlock the Future After Breakthrough Year," 2026. <sup>2</sup> Same; RBI 2026 US development pipeline disclosed via TH FDD. <sup>3</sup> Tim Hortons store locator (locations.timhortons.com), May 2026. <sup>4</sup> US Census Bureau ACS 2023–2024 + 2025 Population Estimates. <sup>5</sup> QSR 50 / FranchiseChatter 2025 review. <sup>•</sup> Based on $1M/store assumption from operator; sensitivity range $850K–$1.25M.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">02 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 3 — THE THESIS (3 pillars)
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">02</div>
+    <div>
+      <div class="eyebrow">Thesis</div>
+      <h2>Three pillars support this investment</h2>
+    </div>
+  </div>
+
+  <div class="grid-3 mt-24">
+    <div>
+      <div class="pill mb-16">Pillar I</div>
+      <h3 class="mb-16">Brand momentum is real and measurable</h3>
+      <p>Tim Hortons US is in its best growth window in 12 years — net +30 stores in 2025, with RBI publicly committing to 50 more US openings in 2026 across 14 states. Same-store sales growth +4.2% system-wide in 2025; cold beverage sales up 10% Q3 2025.<sup>1,2</sup></p>
+    </div>
+    <div>
+      <div class="pill mb-16">Pillar II</div>
+      <h3 class="mb-16">Geographic white space is exploitable</h3>
+      <p>Four of our five target counties — Essex, Passaic, Morris, Monroe (PA) — have zero Tim Hortons today. Combined population 2.80M, weighted-average household income $92K, anchored by Morris County (top-15 US wealthiest by median HHI).<sup>3,4</sup></p>
+    </div>
+    <div>
+      <div class="pill red mb-16">Pillar III</div>
+      <h3 class="mb-16">Operator track record is in place</h3>
+      <p>The sponsor partnership is already an existing Tim Hortons franchisee in good standing operating in the Kansas City DMA. This is not a first-time application; it is a multi-unit expansion by a credentialed operator with live unit-level performance data.<sup>•</sup></p>
+    </div>
+  </div>
+
+  <div class="rule-thin"></div>
+
+  <p class="lede mt-16">Together: a brand on the rise, a market with room, and an operator who has already proven they can run the system. The capital partner's role is to compress what would otherwise be a decade of organic growth into a six-year, dedicated buildout.</p>
+
+  <div class="citations">
+    <small><sup>1</sup> RBI Q4 2025 Results press release; QSR Magazine 2026. <sup>2</sup> CNBC, RBI Q3 2025 earnings coverage, 30 Oct 2025. <sup>3</sup> Tim Hortons store locator (locations.timhortons.com), May 2026. <sup>4</sup> US Census Bureau ACS 2024 / 2025 Population Estimates; Wikipedia citing Census for Morris County wealth ranking. <sup>•</sup> Operator KC store metrics to be appended in supplement when shared.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">03 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 4 — RBI / TIM HORTONS US BRAND MOMENTUM
+============================================================ -->
+<div class="slide dark">
+  <div class="section-header">
+    <div class="section-num" style="color:rgba(250,246,238,0.5)">03</div>
+    <div>
+      <div class="eyebrow">Brand Momentum</div>
+      <h2>Tim Hortons US — strongest growth posture since 2014</h2>
+    </div>
+  </div>
+
+  <div class="grid-4 mb-32">
+    <div class="stat"><div class="num">$47B</div><div class="label">RBI system-wide sales (2025)<sup>1</sup></div></div>
+    <div class="stat"><div class="num">$7.57B</div><div class="label">TH segment sales (2025)<sup>2</sup></div></div>
+    <div class="stat"><div class="num">690</div><div class="label">TH US restaurants (Mar 2026)<sup>3</sup></div></div>
+    <div class="stat"><div class="num">+30</div><div class="label">Net US store growth (2025)<sup>4</sup></div></div>
+  </div>
+
+  <div class="rule-thin" style="background:rgba(250,246,238,0.25)"></div>
+
+  <div class="grid-2 mt-32">
+    <div>
+      <h3 style="color:var(--sand)">2026 RBI US development pipeline</h3>
+      <p style="color:var(--sand);opacity:0.85;margin-top:12px">Per Tim Hortons US president Katerina Glyptis (former BK VP overseeing 7,200 units), 50 new franchised outlets are planned across 14 states for 2026. Distribution skews toward existing strength + Northeast acceleration.<sup>4</sup></p>
+
+      <table style="margin-top:20px;color:var(--sand)">
+        <thead><tr><th style="color:rgba(250,246,238,0.65);border-bottom-color:var(--sand)">State</th><th class="num" style="color:rgba(250,246,238,0.65);border-bottom-color:var(--sand)">2026 New Stores</th></tr></thead>
+        <tbody style="color:var(--sand)">
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15)">New York</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15)">12</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15)">Tennessee, Texas, Michigan</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15)">5 each</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15);color:var(--red);font-weight:600">New Jersey</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15);color:var(--red);font-weight:600">5</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15)">Georgia</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15)">4</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15)">Florida, Ohio</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15)">3 each</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15);color:var(--red);font-weight:600">Pennsylvania</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15);color:var(--red);font-weight:600">2</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.15)">MO, DE, KY, MD, NC</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.15)">1–2 each</td></tr>
+          <tr class="total" style="border-top-color:var(--sand)"><td>Total 2026 plan</td><td class="num">50</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h3 style="color:var(--sand)">Why this matters for the partnership</h3>
+      <ul class="bullets" style="color:var(--sand);margin-top:12px">
+        <li>RBI's organic 2026 plan in our geography: <strong style="color:var(--red)">7 stores combined</strong> (5 NJ + 2 PA).</li>
+        <li>Our 25-store program over six years averages <strong>4.2 stores/year</strong> in our footprint — additive to, not duplicative of, RBI's pipeline.</li>
+        <li>Operator-led development partnerships (vs. one-off franchisees) are the structural way RBI is unlocking US growth — this aligns directly with the playbook Glyptis is executing.</li>
+      </ul>
+
+      <div class="callout dark mt-32">
+        <div class="label" style="color:rgba(250,246,238,0.6)">Unit-level momentum (Canada proxy)</div>
+        <p style="color:var(--sand)">Tim Hortons Canadian unit profitability averaged <strong>~$216K EBITDA</strong> per location in 2025 — RBI cited coffee and tariff cost headwinds as transitory pressure. Historical peak was $320K in 2018.<sup>5</sup></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="citations" style="border-top-color:rgba(250,246,238,0.25)">
+    <small style="color:rgba(250,246,238,0.55)"><sup>1</sup> RBI Q4 2025 results press release. <sup>2</sup> RBI 2025 segment data — TH (Canada + US combined) restaurant count 4,586. <sup>3</sup> ScrapeHero TH US location report, March 2026. <sup>4</sup> QSR Magazine, "Tim Hortons US Ready to Unlock the Future," 2026, citing Glyptis interview + 2025 FDD. <sup>5</sup> Yahoo Finance / Globe and Mail coverage of RBI 2025 results.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">04 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 5 — OPERATOR CREDENTIALS
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">04</div>
+    <div>
+      <div class="eyebrow">Sponsor &amp; Operator</div>
+      <h2>An existing Tim Hortons operator, not a first-time applicant</h2>
+    </div>
+  </div>
+
+  <div class="grid-2 mt-16">
+    <div>
+      <p class="lede mb-24">The partnership is structured as an equal three-way LLC between three principals, two of whom currently operate a Tim Hortons location in the Kansas City DMA in good standing with RBI. This is the structural distinction that separates this opportunity from a typical first-franchisee multi-unit application.</p>
+
+      <h3 class="mt-24 mb-16">Why this matters to RBI &amp; to the capital partner</h3>
+      <ul class="bullets">
+        <li>RBI multi-unit Development Agreements (DAs) typically require operator track record. The partnership clears that bar on day one.</li>
+        <li>Real-world unit-level data from the existing KC store informs realistic AUV ramp, labor model, and break-even assumptions in this deck — not theoretical FDD averages.</li>
+        <li>SBA 7(a) underwriting weighs operator industry experience heavily. The KC store is the QSR / Tim Hortons-specific experience SBA lenders look for.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Partners</h3>
+
+      <div style="border:1px solid var(--rule);background:white;padding:24px;margin-bottom:16px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px">
+          <div style="font-family:'Spectral',serif;font-size:22px;font-weight:500">Rafael Rodriguez</div>
+          <div style="font-variant-numeric:tabular-nums;font-family:'Spectral',serif;font-size:22px">33.33%</div>
+        </div>
+        <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);font-weight:600">Managing Partner · Development &amp; Real Estate</div>
+        <p style="font-size:13px;margin-top:10px;color:var(--ink)">Multi-venture operator across financial services, healthcare, and hospitality (BrightPath Ascend Group). Leads site selection, real-estate negotiation, and capital strategy.</p>
+      </div>
+
+      <div style="border:1px solid var(--rule);background:white;padding:24px;margin-bottom:16px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px">
+          <div style="font-family:'Spectral',serif;font-size:22px;font-weight:500">Gyasi Parkins</div>
+          <div style="font-variant-numeric:tabular-nums;font-family:'Spectral',serif;font-size:22px">33.33%</div>
+        </div>
+        <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);font-weight:600">Operating Partner · Network Operations</div>
+        <p style="font-size:13px;margin-top:10px;color:var(--ink)">Existing Tim Hortons franchisee — Kansas City DMA store [location · TTM AUV · open date <span style="color:var(--red);font-style:italic">to be appended</span>]. Day-to-day operating discipline.</p>
+      </div>
+
+      <div style="border:1px solid var(--rule);background:white;padding:24px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px">
+          <div style="font-family:'Spectral',serif;font-size:22px;font-weight:500">Lawrence Parkins</div>
+          <div style="font-variant-numeric:tabular-nums;font-family:'Spectral',serif;font-size:22px">33.34%</div>
+        </div>
+        <div style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);font-weight:600">Operating Partner · Training &amp; Network Build-out</div>
+        <p style="font-size:13px;margin-top:10px;color:var(--ink)">Co-operator on the existing KC store; leads crew training, store-opening playbook, and standardization across new builds.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">05 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 6 — MARKET: 5-COUNTY THESIS
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">05</div>
+    <div>
+      <div class="eyebrow">Market</div>
+      <h2>Five contiguous counties · 2.80M people · weighted HHI $92K</h2>
+    </div>
+  </div>
+
+  <div class="county-grid mb-24">
+    <div class="county-card">
+      <div class="county-name">Hudson</div>
+      <div class="county-state">New Jersey</div>
+      <div class="county-stat"><div class="v">718,323</div><div class="k">Population</div></div>
+      <div class="county-stat"><div class="v">$96,041</div><div class="k">Median HHI</div></div>
+      <div class="county-stat"><div class="v">1</div><div class="k">TH stores today</div></div>
+    </div>
+    <div class="county-card">
+      <div class="county-name">Essex</div>
+      <div class="county-state">New Jersey</div>
+      <div class="county-stat"><div class="v">863,002</div><div class="k">Population</div></div>
+      <div class="county-stat"><div class="v">$80,789</div><div class="k">Median HHI</div></div>
+      <div class="county-stat"><div class="v">0</div><div class="k">TH stores today</div></div>
+    </div>
+    <div class="county-card">
+      <div class="county-name">Passaic</div>
+      <div class="county-state">New Jersey</div>
+      <div class="county-stat"><div class="v">531,624</div><div class="k">Population</div></div>
+      <div class="county-stat"><div class="v">$87,137</div><div class="k">Median HHI</div></div>
+      <div class="county-stat"><div class="v">0</div><div class="k">TH stores today</div></div>
+    </div>
+    <div class="county-card">
+      <div class="county-name">Morris</div>
+      <div class="county-state">New Jersey</div>
+      <div class="county-stat"><div class="v">524,251</div><div class="k">Population</div></div>
+      <div class="county-stat"><div class="v">$137,326</div><div class="k">Median HHI</div></div>
+      <div class="county-stat"><div class="v">0</div><div class="k">TH stores today</div></div>
+    </div>
+    <div class="county-card">
+      <div class="county-name">Monroe</div>
+      <div class="county-state">Pennsylvania</div>
+      <div class="county-stat"><div class="v">167,515</div><div class="k">Population</div></div>
+      <div class="county-stat"><div class="v">$83,565</div><div class="k">Median HHI</div></div>
+      <div class="county-stat"><div class="v">0</div><div class="k">TH stores today</div></div>
+    </div>
+  </div>
+
+  <div class="grid-2 mt-24">
+    <div class="callout">
+      <div class="label">Daypart anchor — Hudson + Essex</div>
+      <p>Hudson County is one of the most densely populated counties in the United States. Combined with Essex (Newark + Newark Liberty Airport employment base), the two counties anchor a daily commuter daypart with Lincoln Tunnel / GW Bridge / PATH ridership — Tim Hortons' historical strength.</p>
+    </div>
+    <div class="callout">
+      <div class="label">Income anchor — Morris</div>
+      <p>Morris County's median household income of $137K places it among the top 15 wealthiest US counties, with 74% homeownership. This supports premium pricing, larger ticket size, and strong AM-daypart capture from suburban commuters along I-287.</p>
+    </div>
+  </div>
+
+  <div class="grid-2 mt-16">
+    <div class="callout">
+      <div class="label">Hispanic-majority opportunity — Passaic</div>
+      <p>Passaic County is 43% Hispanic — the highest concentration in our footprint. Localization (bilingual marketing, menu adaptation tested in Latin TH markets) creates a brand-differentiation play vs. Dunkin'.</p>
+    </div>
+    <div class="callout">
+      <div class="label">I-80 trade-area — Monroe PA</div>
+      <p>Monroe County captures ~80,000 vehicles/day on I-80 in the Stroudsburg corridor (22% trucks), plus Pocono tourism overflow and NYC-bound super-commuters. The Exit 308 reconstruction project upgrades site economics for new builds.</p>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small>Sources — Hudson, Essex, Passaic, Morris (NJ), Monroe (PA): US Census Bureau ACS 2023–2024 + 2025 Population Estimates; Census Reporter; Neilsberg 2025 income updates; NJ Demographics; PA Demographics; Wikipedia (Morris County) citing Census 2020 wealth ranking; PennDOT / Navbug I-80 traffic. Tim Hortons store count: locations.timhortons.com, May 2026 — confirmed Hudson (North Bergen, 8401 River Rd); zero in Essex / Passaic / Morris / Monroe PA.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">06 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 7 — COMPETITIVE LANDSCAPE
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">06</div>
+    <div>
+      <div class="eyebrow">Competitive Landscape</div>
+      <h2>White space exists in the most-saturated coffee market in America</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <h3 class="mb-16">NJ + PA QSR coffee/breakfast unit footprint</h3>
+
+      <svg class="schematic" viewBox="0 0 480 280" style="width:100%;height:auto;margin-bottom:16px">
+        <!-- axis -->
+        <line class="axis" x1="180" y1="20" x2="180" y2="260"/>
+        <!-- bars -->
+        <g>
+          <rect class="bar" x="180" y="40" width="280" height="22"/>
+          <text x="170" y="55" text-anchor="end" font-weight="600">Dunkin' NJ</text>
+          <text x="465" y="55">877</text>
+        </g>
+        <g>
+          <rect class="bar alt" x="180" y="80" width="142" height="22"/>
+          <text x="170" y="95" text-anchor="end" font-weight="600">Starbucks PA</text>
+          <text x="327" y="95">445</text>
+        </g>
+        <g>
+          <rect class="bar alt" x="180" y="120" width="116" height="22"/>
+          <text x="170" y="135" text-anchor="end" font-weight="600">Starbucks NJ</text>
+          <text x="301" y="135">365</text>
+        </g>
+        <g>
+          <rect class="bar alt" x="180" y="160" width="92" height="22"/>
+          <text x="170" y="175" text-anchor="end" font-weight="600">Wawa (NJ+PA core)</text>
+          <text x="277" y="175">~1,040<tspan dx="3">total*</tspan></text>
+        </g>
+        <g>
+          <rect class="bar" style="fill:var(--red)" x="180" y="200" width="20" height="22"/>
+          <text x="170" y="215" text-anchor="end" font-weight="600">Tim Hortons NJ</text>
+          <text x="205" y="215">~12</text>
+        </g>
+        <g>
+          <rect class="bar" style="fill:var(--red)" x="180" y="240" width="6" height="14"/>
+          <text x="170" y="252" text-anchor="end" font-weight="600">TH — target counties</text>
+          <text x="195" y="252">1</text>
+        </g>
+        <text x="180" y="278" class="label">store count, recent 2025–26 data</text>
+      </svg>
+
+      <small>* Wawa + Sheetz are convenience-fuel hybrid; not direct daypart substitutes for dedicated coffee/baked-goods QSR.</small>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Positioning</h3>
+      <p class="mb-24">Tim Hortons sits in a distinct slot the NJ/PA market has never had filled at scale: <strong>premium-to-Dunkin', value-to-Starbucks</strong>, with a Canadian heritage food program (Timbits, breakfast wraps, fresh-baked goods) that Dunkin' has retreated from.</p>
+
+      <table>
+        <thead><tr><th>Banner</th><th>Position</th><th class="num">Avg ticket<sup>•</sup></th></tr></thead>
+        <tbody>
+          <tr><td>Starbucks</td><td>Premium specialty</td><td class="num">$8–10</td></tr>
+          <tr><td><strong>Tim Hortons</strong></td><td><strong>Premium-value · food-led</strong></td><td class="num"><strong>$6–8</strong></td></tr>
+          <tr><td>Dunkin'</td><td>Value · drink-led</td><td class="num">$5–7</td></tr>
+          <tr><td>Wawa / Sheetz</td><td>Convenience hybrid</td><td class="num">$4–8</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout mt-32">
+        <div class="label">Wawa's 2030 expansion is a signal, not a threat</div>
+        <p>Wawa plans to grow to ~1,800 stores by 2030 (currently ~1,040). The category is investing — and it's investing because daypart consumption is growing. Tim Hortons' food-forward positioning shares occasion with Wawa less than it shares with Dunkin'.</p>
+      </div>
+
+      <small class="mt-16" style="display:block"><sup>•</sup> Avg ticket figures are industry-standard QSR coffee benchmarks; precise franchisee data confirmed in Item 19 of TH FDD.</small>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small>Sources — Dunkin' NJ count: VinePair / xMap, 2025–26. Starbucks NJ + PA: ScrapeHero April 2026, xWiz. Wawa: PhillyVoice / CSP Daily News (2030 plan). Sheetz: Vista Today, December 2025. Tim Hortons US store count: ScrapeHero March 2026; NJ-specific via locations.timhortons.com.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">07 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 8 — SITE SELECTION METHODOLOGY
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">07</div>
+    <div>
+      <div class="eyebrow">Site Selection</div>
+      <h2>Methodology — corridor-led, traffic-validated</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <p class="lede mb-24">Sites are screened against six quantitative gates and three qualitative gates. Every proposed location must pass all nine before site approval is sought from RBI.</p>
+
+      <h3 class="mb-16">Quantitative gates</h3>
+      <ul class="clean">
+        <li><span class="marker">01</span><span><strong>AADT minimum</strong> — 25,000+ vehicles/day on adjacent corridor (interstate-anchored sites: 50,000+).</span></li>
+        <li><span class="marker">02</span><span><strong>3-mile trade-area population</strong> — 25,000+ residents.</span></li>
+        <li><span class="marker">03</span><span><strong>3-mile median HHI</strong> — $70,000+.</span></li>
+        <li><span class="marker">04</span><span><strong>Daytime population index</strong> — 100+ (employment + residential).</span></li>
+        <li><span class="marker">05</span><span><strong>Drive-thru feasibility</strong> — site supports stacking 8+ vehicles.</span></li>
+        <li><span class="marker">06</span><span><strong>Ingress/egress</strong> — full-movement intersection or signalized access.</span></li>
+      </ul>
+
+      <h3 class="mb-16 mt-32">Qualitative gates</h3>
+      <ul class="clean">
+        <li><span class="marker">A</span><span><strong>Co-tenancy</strong> — anchored center or strong adjacent traffic generator (grocery, gym, gas, big box).</span></li>
+        <li><span class="marker">B</span><span><strong>Direct competitor proximity</strong> — within 1 mile of Dunkin' or Starbucks (cannibalization is the wrong instinct here — competitors validate the daypart).</span></li>
+        <li><span class="marker">C</span><span><strong>RBI brand-fit</strong> — visibility, signage, hours of operation feasibility.</span></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Priority corridors — by county</h3>
+
+      <table>
+        <thead><tr><th>County</th><th>Primary corridor(s)</th><th>Tier</th></tr></thead>
+        <tbody>
+          <tr><td>Hudson, NJ</td><td>NJ-3 · NJ-495 · Tonnelle Ave (US-1/9) · JFK Blvd</td><td>A</td></tr>
+          <tr><td>Essex, NJ</td><td>I-280 · NJ-21 · NJ-23 · Bloomfield Ave</td><td>A</td></tr>
+          <tr><td>Passaic, NJ</td><td>NJ-23 · US-46 · NJ-3 · I-80 (lower)</td><td>A</td></tr>
+          <tr><td>Morris, NJ</td><td>I-287 · I-80 (upper) · US-46 · NJ-10</td><td>B</td></tr>
+          <tr><td>Monroe, PA</td><td>I-80 (Stroudsburg) · I-380 · PA-611 · US-209</td><td>B</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout mt-32">
+        <div class="label">Real-time AADT pulls</div>
+        <p>For each site under consideration, NJDOT Annual Average Daily Traffic and PennDOT Traffic Volume are queried directly. Final site memos to RBI include exact AADT, peak-hour split, and 5-year traffic trend.</p>
+      </div>
+
+      <h3 class="mb-16 mt-32">Anchor data points</h3>
+      <ul class="bullets">
+        <li>I-80 Stroudsburg: <strong>~80,000 AADT, 22% trucks</strong> (PennDOT-cited).</li>
+        <li>GW Bridge / Lincoln Tunnel: ~290K + ~120K vehicles/day combined (PANYNJ 2024).</li>
+        <li>I-287 Morris County: dense suburban-commuter spine to NYC.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small>Sources — NJDOT Traffic Volume Counts (nj.gov/transportation/refdata/roadway/traffic.shtm); NJTPA Annual Average Daily Traffic dataset; PennDOT Monroe County Traffic Volume PDF (gis.penndot.pa.gov); Port Authority of NY/NJ 2024 Monthly Traffic and E-ZPass Usage report (panynj.gov); Navbug citing PennDOT for I-80 Stroudsburg corridor.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">08 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 9 — DEVELOPMENT PLAN (year by year)
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">08</div>
+    <div>
+      <div class="eyebrow">Development Plan</div>
+      <h2>25 stores · six years · 2026–2031</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <table>
+        <thead>
+          <tr><th>Year</th><th class="num">Opens</th><th class="num">Cumulative</th><th>Geography</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2026</td><td class="num">3</td><td class="num">3</td><td>Hudson · Essex</td></tr>
+          <tr><td>2027</td><td class="num">4</td><td class="num">7</td><td>+ Passaic</td></tr>
+          <tr><td>2028</td><td class="num">5</td><td class="num">12</td><td>+ Morris</td></tr>
+          <tr><td>2029</td><td class="num">5</td><td class="num">17</td><td>All 4 NJ counties</td></tr>
+          <tr><td>2030</td><td class="num">5</td><td class="num">22</td><td>+ Monroe PA</td></tr>
+          <tr><td>2031</td><td class="num">3</td><td class="num">25</td><td>Densification — fill</td></tr>
+          <tr class="total"><td>Total</td><td class="num">25</td><td class="num">25</td><td>5 counties</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="mt-32 mb-16">Sequencing logic</h3>
+      <ul class="bullets">
+        <li><strong>Year 1 (2026)</strong> — open 3 stores in proven daypart (Hudson + Essex). Validates operating model in NJ before scaling.</li>
+        <li><strong>Years 2–3</strong> — add Passaic and Morris. NJ-only buildout simplifies labor &amp; supply chain.</li>
+        <li><strong>Years 4–5</strong> — Monroe PA enters. Crosses state line only after NJ ops are stabilized.</li>
+        <li><strong>Year 6</strong> — densification of strongest sub-markets. Final 3 stores fill the network.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Cumulative store curve</h3>
+      <svg class="schematic" viewBox="0 0 480 320" style="width:100%;height:auto">
+        <!-- axes -->
+        <line class="axis" x1="60" y1="20" x2="60" y2="280"/>
+        <line class="axis" x1="60" y1="280" x2="460" y2="280"/>
+        <!-- y ticks -->
+        <g class="label">
+          <text x="50" y="284" text-anchor="end">0</text>
+          <text x="50" y="232" text-anchor="end">5</text>
+          <text x="50" y="180" text-anchor="end">10</text>
+          <text x="50" y="128" text-anchor="end">15</text>
+          <text x="50" y="76" text-anchor="end">20</text>
+          <text x="50" y="28" text-anchor="end">25</text>
+        </g>
+        <!-- gridlines -->
+        <g stroke="#B8B0A0" stroke-dasharray="2 4" stroke-width="0.5" opacity="0.4">
+          <line x1="60" y1="232" x2="460" y2="232"/>
+          <line x1="60" y1="180" x2="460" y2="180"/>
+          <line x1="60" y1="128" x2="460" y2="128"/>
+          <line x1="60" y1="76" x2="460" y2="76"/>
+          <line x1="60" y1="28" x2="460" y2="28"/>
+        </g>
+        <!-- step line for cumulative store count -->
+        <polyline fill="none" stroke="#0E2440" stroke-width="2"
+          points="60,280 60,249 130,249 130,207 195,207 195,156 260,156 260,104 325,104 325,53 390,53 390,22 460,22"/>
+        <!-- data points -->
+        <g fill="#0E2440">
+          <circle cx="130" cy="249" r="4"/>
+          <circle cx="195" cy="207" r="4"/>
+          <circle cx="260" cy="156" r="4"/>
+          <circle cx="325" cy="104" r="4"/>
+          <circle cx="390" cy="53" r="4"/>
+          <circle cx="460" cy="22" r="4"/>
+        </g>
+        <!-- year labels -->
+        <g class="label">
+          <text x="130" y="298" text-anchor="middle">2026</text>
+          <text x="195" y="298" text-anchor="middle">2027</text>
+          <text x="260" y="298" text-anchor="middle">2028</text>
+          <text x="325" y="298" text-anchor="middle">2029</text>
+          <text x="390" y="298" text-anchor="middle">2030</text>
+          <text x="460" y="298" text-anchor="middle">2031</text>
+        </g>
+        <!-- value labels at points -->
+        <g class="label" font-weight="600">
+          <text x="135" y="244">3</text>
+          <text x="200" y="202">7</text>
+          <text x="265" y="151">12</text>
+          <text x="330" y="99">17</text>
+          <text x="395" y="48">22</text>
+          <text x="445" y="17">25</text>
+        </g>
+        <text x="20" y="150" class="label" transform="rotate(-90 20 150)" text-anchor="middle">Cumulative stores open</text>
+      </svg>
+
+      <p class="mt-24"><small>Sequencing reflects an honest expectation: opening cadence accelerates as the operations team scales (manager bench, training capacity, supply-chain density) and decelerates in Year 6 as the network reaches mature density.</small></p>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">09 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 10 — UNIT ECONOMICS (single-store)
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">09</div>
+    <div>
+      <div class="eyebrow">Unit Economics</div>
+      <h2>Single-store P&amp;L · stabilized year</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <h3 class="mb-16">Revenue &amp; cost structure</h3>
+      <table>
+        <thead>
+          <tr><th>Line</th><th class="num">$ /yr</th><th class="num">% of rev</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Revenue (TH US AUV, 2024)</td><td class="num">$1,188,000</td><td class="num">100%</td></tr>
+          <tr><td>Royalty (5% midpoint)<sup>1</sup></td><td class="num">(59,400)</td><td class="num">5.0%</td></tr>
+          <tr><td>Ad fund<sup>1</sup></td><td class="num">(47,520)</td><td class="num">4.0%</td></tr>
+          <tr><td>COGS (food, paper)<sup>2</sup></td><td class="num">(356,400)</td><td class="num">30.0%</td></tr>
+          <tr><td>Labor (incl. benefits)<sup>2</sup></td><td class="num">(320,760)</td><td class="num">27.0%</td></tr>
+          <tr><td>Occupancy (rent + CAM)<sup>2</sup></td><td class="num">(106,920)</td><td class="num">9.0%</td></tr>
+          <tr><td>Other operating</td><td class="num">(83,160)</td><td class="num">7.0%</td></tr>
+          <tr class="total"><td>Store-level EBITDA</td><td class="num">$213,840</td><td class="num">18.0%</td></tr>
+        </tbody>
+      </table>
+
+      <small class="mt-16" style="display:block"><sup>1</sup> Royalty 4.5–6%, ad fund 4%, per public TH 2025 FDD reviews. <sup>2</sup> COGS / labor / occupancy figures are QSR industry midpoints; finalized assumptions will be calibrated to the operator's existing KC store actuals.</small>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Build-out economics</h3>
+      <table>
+        <thead><tr><th>Line</th><th class="num">Low</th><th class="num">Base</th><th class="num">High</th></tr></thead>
+        <tbody>
+          <tr><td>Construction (TI / FF&amp;E)</td><td class="num">$650K</td><td class="num">$800K</td><td class="num">$1.0M</td></tr>
+          <tr><td>Franchise fee<sup>1</sup></td><td class="num">$50K</td><td class="num">$50K</td><td class="num">$50K</td></tr>
+          <tr><td>Pre-opening · training</td><td class="num">$50K</td><td class="num">$70K</td><td class="num">$90K</td></tr>
+          <tr><td>Working capital</td><td class="num">$50K</td><td class="num">$80K</td><td class="num">$110K</td></tr>
+          <tr class="total"><td>Total project / store</td><td class="num">$800K</td><td class="num">$1.0M</td><td class="num">$1.25M</td></tr>
+        </tbody>
+      </table>
+
+      <p class="mt-24"><small>Excludes real-estate purchase. Most sites pursued under ground lease; build-out cost above is the TI / equipment / opening layer the partnership funds.</small></p>
+
+      <h3 class="mt-32 mb-16">AUV ramp assumption</h3>
+      <table>
+        <thead><tr><th>Year of operation</th><th class="num">% of mature AUV</th><th class="num">Revenue</th></tr></thead>
+        <tbody>
+          <tr><td>Year 1</td><td class="num">70%</td><td class="num">$832K</td></tr>
+          <tr><td>Year 2</td><td class="num">85%</td><td class="num">$1.010M</td></tr>
+          <tr><td>Year 3+</td><td class="num">100%</td><td class="num">$1.188M</td></tr>
+        </tbody>
+      </table>
+
+      <small class="mt-16" style="display:block">Conservative ramp; TH US new-build performance varies by trade area. Mature year 3+ at $1.188M = TH US 2024 system AUV.</small>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small>Sources — TH 2025 FDD via SharpSheets, FranchiseChatter, VettedBiz; QSR 50 AUV; G4 Construction Management 2025 QSR build-out benchmarks. Operator-specific calibration from existing Kansas City DMA store to be applied in final model.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">10 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 11 — CAPITAL STRUCTURE: DUAL PATH
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">10</div>
+    <div>
+      <div class="eyebrow">Capital Structure</div>
+      <h2>Two capital paths · same economics</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <div class="pill mb-16">Path A · Recommended</div>
+      <h3 class="mb-16">SBA 7(a) leveraged</h3>
+      <p class="mb-24">Tim Hortons is on the <strong>SBA Franchise Directory</strong>, qualifying every store for SBA 7(a) financing of up to $5M per borrower. SBA Preferred Lenders for QSR franchise development (Live Oak Bank, Wells Fargo SBA, Huntington, ReadyCapital) typically finance 85–90% of total project cost.</p>
+
+      <table>
+        <thead><tr><th>Per store</th><th class="num">$</th><th class="num">%</th></tr></thead>
+        <tbody>
+          <tr><td>Total project cost</td><td class="num">$1.000M</td><td class="num">100%</td></tr>
+          <tr><td>SBA 7(a) loan</td><td class="num">$0.850M</td><td class="num">85%</td></tr>
+          <tr><td>Equity injection</td><td class="num">$0.150M</td><td class="num">15%</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout mt-32">
+        <div class="label">Total program — SBA path</div>
+        <p><strong>$25M total project</strong> · $21.25M SBA debt across 25 SBA loans · <strong>$3.75M total equity</strong> required from sponsors + capital partner combined.</p>
+      </div>
+
+      <h3 class="mt-32 mb-16">SBA loan terms — typical</h3>
+      <ul class="bullets">
+        <li>Term: 10 years (FF&amp;E) / 25 years (real estate).</li>
+        <li>Rate: Prime + 2.75% (current ~10.25% all-in).</li>
+        <li>Personal guarantee required from each principal.</li>
+        <li>Collateral: store assets + cross-collateralization across program.</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="pill mb-16">Path B · Conventional</div>
+      <h3 class="mb-16">Conventional bank + equity</h3>
+      <p class="mb-24">Conventional QSR development financing typically caps at 60–65% loan-to-cost. Used as a sensitivity comparison only; SBA path is materially more accretive to equity returns at the partnership scale.</p>
+
+      <table>
+        <thead><tr><th>Per store</th><th class="num">$</th><th class="num">%</th></tr></thead>
+        <tbody>
+          <tr><td>Total project cost</td><td class="num">$1.000M</td><td class="num">100%</td></tr>
+          <tr><td>Conventional loan</td><td class="num">$0.650M</td><td class="num">65%</td></tr>
+          <tr><td>Equity injection</td><td class="num">$0.350M</td><td class="num">35%</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout mt-32">
+        <div class="label">Total program — Conventional path</div>
+        <p><strong>$25M total project</strong> · $16.25M debt · <strong>$8.75M total equity</strong> required (~2.3× more equity than SBA path).</p>
+      </div>
+
+      <h3 class="mt-32 mb-16">Why we lead with SBA</h3>
+      <ul class="bullets">
+        <li>Lower equity injection per store releases the capital partner from over-funding the program.</li>
+        <li>SBA-guaranteed amortization lowers risk-adjusted cost of debt.</li>
+        <li>Tim Hortons SBA-eligibility is established; underwriting cycle is faster than syndicated bank deals.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small>Sources — SBA 7(a) program parameters: SBA.gov; SBA Franchise Directory listing for Tim Hortons (Restaurant Brands International). Conventional QSR loan-to-cost: industry benchmarks; Westwood Net Lease Advisors 2025; FranchiseDirect / RBI corporate franchisee guidance.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">11 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 12 — FIVE-YEAR FINANCIAL PROJECTION
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">11</div>
+    <div>
+      <div class="eyebrow">Financial Projection · Path A (SBA)</div>
+      <h2>Six-year build · directional P&amp;L · all 25 stores</h2>
+    </div>
+  </div>
+
+  <table style="font-size:12.5px">
+    <thead>
+      <tr>
+        <th>($M unless noted)</th>
+        <th class="num">2026</th>
+        <th class="num">2027</th>
+        <th class="num">2028</th>
+        <th class="num">2029</th>
+        <th class="num">2030</th>
+        <th class="num">2031</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Stores opened (year)</td><td class="num">3</td><td class="num">4</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">3</td></tr>
+      <tr><td>Cumulative stores</td><td class="num">3</td><td class="num">7</td><td class="num">12</td><td class="num">17</td><td class="num">22</td><td class="num">25</td></tr>
+      <tr><td>Mature stores (Y3+)</td><td class="num">0</td><td class="num">0</td><td class="num">3</td><td class="num">7</td><td class="num">12</td><td class="num">17</td></tr>
+      <tr><td>System revenue<sup>1</sup></td><td class="num">$2.5</td><td class="num">$6.4</td><td class="num">$11.8</td><td class="num">$17.5</td><td class="num">$23.5</td><td class="num">$27.8</td></tr>
+      <tr><td>Store-level EBITDA<sup>2</sup></td><td class="num">$0.4</td><td class="num">$1.0</td><td class="num">$1.9</td><td class="num">$3.0</td><td class="num">$4.0</td><td class="num">$5.0</td></tr>
+      <tr><td>G&amp;A overhead<sup>3</sup></td><td class="num">(0.4)</td><td class="num">(0.6)</td><td class="num">(0.8)</td><td class="num">(1.0)</td><td class="num">(1.2)</td><td class="num">(1.3)</td></tr>
+      <tr><td>EBITDA — partnership</td><td class="num">($0.1)</td><td class="num">$0.3</td><td class="num">$0.9</td><td class="num">$1.8</td><td class="num">$2.8</td><td class="num">$3.8</td></tr>
+      <tr><td>SBA debt service<sup>4</sup></td><td class="num">(0.4)</td><td class="num">(0.9)</td><td class="num">(1.6)</td><td class="num">(2.3)</td><td class="num">(3.0)</td><td class="num">(3.4)</td></tr>
+      <tr class="total"><td>Net to equity</td><td class="num">($0.5)</td><td class="num">($0.6)</td><td class="num">($0.7)</td><td class="num">($0.5)</td><td class="num">($0.2)</td><td class="num">$0.4</td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid-2 mt-32">
+    <div class="callout">
+      <div class="label">Reading the curve</div>
+      <p>Years 1–5 are intentionally cash-negative on a partnership level — this is what every multi-unit franchise development program looks like. Capital is consumed funding equity injections on each new store. Year 5 turns; Year 6 onward is the cash-on-cash and IRR engine. Stabilized program (post-2031): $5M+ store-level EBITDA per year against $3.75M total equity invested.</p>
+    </div>
+    <div class="callout">
+      <div class="label">Stabilized year (2032+) — illustrative</div>
+      <p>25 mature stores × $214K store-level EBITDA = <strong>$5.35M</strong> · less G&amp;A $1.4M = <strong>$3.95M partnership EBITDA</strong>. At a 6× exit multiple (typical multi-unit QSR sale), enterprise value ≈ <strong>$23.7M</strong>; less remaining SBA debt; equity proceeds support 2.5–3.0× MOIC over a 7-year hold.</p>
+    </div>
+  </div>
+
+  <div class="citations">
+    <small><sup>1</sup> Revenue applies AUV ramp: Y1 70%, Y2 85%, Y3+ 100% × $1.188M. <sup>2</sup> Store-level EBITDA ~18% of revenue, blended for ramping vs mature mix. <sup>3</sup> G&amp;A scales with store count: area managers, training, accounting, real estate. <sup>4</sup> SBA 7(a) debt service @ Prime + 2.75%, 10-yr amort, $0.850M / store. All numbers directional pending operator KC actuals + final lender quotes; sensitivity tables on next slide.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">12 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 13 — RETURNS & SENSITIVITY
+============================================================ -->
+<div class="slide dark">
+  <div class="section-header">
+    <div class="section-num" style="color:rgba(250,246,238,0.5)">12</div>
+    <div>
+      <div class="eyebrow">Returns &amp; Sensitivity</div>
+      <h2>Returns to capital partner — base, downside, upside</h2>
+    </div>
+  </div>
+
+  <div class="grid-3">
+    <div>
+      <div class="pill mb-16" style="border-color:var(--sand);color:var(--sand)">Downside</div>
+      <h3 style="color:var(--sand)">Conservative case</h3>
+      <table style="margin-top:16px">
+        <tbody style="color:var(--sand)">
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Mature AUV</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">$1.00M</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">EBITDA margin</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">14%</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Build cost / store</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">$1.25M</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Hold</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">10 yrs</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Exit multiple</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">5×</td></tr>
+          <tr class="total" style="border-top-color:var(--sand)"><td>IRR</td><td class="num">~14%</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">MOIC</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">2.0×</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <div class="pill mb-16" style="border-color:var(--red);color:var(--red)">Base</div>
+      <h3 style="color:var(--sand)">Expected case</h3>
+      <table style="margin-top:16px">
+        <tbody style="color:var(--sand)">
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Mature AUV</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">$1.188M</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">EBITDA margin</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">18%</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Build cost / store</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">$1.00M</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Hold</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">7 yrs</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Exit multiple</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">6×</td></tr>
+          <tr class="total" style="border-top-color:var(--sand)"><td>IRR</td><td class="num" style="color:var(--red);font-weight:700">22–25%</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">MOIC</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">2.5×</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <div class="pill mb-16" style="border-color:var(--sand);color:var(--sand)">Upside</div>
+      <h3 style="color:var(--sand)">Operator-execution case</h3>
+      <table style="margin-top:16px">
+        <tbody style="color:var(--sand)">
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Mature AUV</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">$1.30M</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">EBITDA margin</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">20%</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Build cost / store</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">$0.95M</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Hold</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">7 yrs</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">Exit multiple</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">7×</td></tr>
+          <tr class="total" style="border-top-color:var(--sand)"><td>IRR</td><td class="num">~30%</td></tr>
+          <tr><td style="border-bottom-color:rgba(250,246,238,0.2)">MOIC</td><td class="num" style="border-bottom-color:rgba(250,246,238,0.2)">3.5×</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="rule-thin mt-32" style="background:rgba(250,246,238,0.25)"></div>
+
+  <div class="grid-2 mt-32">
+    <div>
+      <h3 style="color:var(--sand)">Cash-on-cash trajectory (base case)</h3>
+      <ul class="bullets" style="color:var(--sand)">
+        <li>Years 1–4: net cash drag (capital deployment).</li>
+        <li>Year 5: break-even on cash.</li>
+        <li>Year 6: <strong>~6% cash-on-cash</strong>.</li>
+        <li>Year 7+: <strong>14–18% cash-on-cash</strong> stabilized.</li>
+        <li>Year 7 exit: principal recovery + capital gain via portfolio sale or refi-and-hold.</li>
+      </ul>
+    </div>
+    <div class="callout dark">
+      <div class="label" style="color:rgba(250,246,238,0.6)">Comparable transaction multiples</div>
+      <p style="color:var(--sand)">Multi-unit Tim Hortons / Burger King / Popeyes operator portfolios have transacted at <strong>5–8× LTM EBITDA</strong> in recent years (e.g. Carrols Restaurant Group acquisition by RBI 2024 — strategic; Sun Holdings, GPS Hospitality, Axum Capital — financial buyers). Base case exit at 6× sits at the conservative midpoint.</p>
+    </div>
+  </div>
+
+  <div class="citations" style="border-top-color:rgba(250,246,238,0.25)">
+    <small style="color:rgba(250,246,238,0.55)">All return scenarios are illustrative, derived from publicly cited TH US AUV ($1.188M, 2024), TH FDD royalty/ad fund (5% / 4%), industry-standard QSR cost structure, and SBA 7(a) program terms. Final returns calibrated to operator's existing KC store actuals. Past performance not indicative of future results.</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">13 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 14 — USE OF FUNDS
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">13</div>
+    <div>
+      <div class="eyebrow">Use of Funds</div>
+      <h2>Where the equity goes</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <h3 class="mb-16">$3.75M total equity allocation</h3>
+      <table>
+        <thead><tr><th>Use</th><th class="num">$</th><th class="num">%</th></tr></thead>
+        <tbody>
+          <tr><td>Equity injections — 25 stores @ $150K</td><td class="num">$3.75M</td><td class="num">100%</td></tr>
+          <tr><td colspan="3" style="padding:14px 0 6px;font-style:italic;color:var(--muted);font-size:11px;letter-spacing:0.08em;text-transform:uppercase">Drawn over 6 years per development schedule</td></tr>
+          <tr><td>Year 1 (3 stores)</td><td class="num">$0.45M</td><td class="num">12%</td></tr>
+          <tr><td>Year 2 (4 stores)</td><td class="num">$0.60M</td><td class="num">16%</td></tr>
+          <tr><td>Year 3 (5 stores)</td><td class="num">$0.75M</td><td class="num">20%</td></tr>
+          <tr><td>Year 4 (5 stores)</td><td class="num">$0.75M</td><td class="num">20%</td></tr>
+          <tr><td>Year 5 (5 stores)</td><td class="num">$0.75M</td><td class="num">20%</td></tr>
+          <tr><td>Year 6 (3 stores)</td><td class="num">$0.45M</td><td class="num">12%</td></tr>
+          <tr class="total"><td>Total equity</td><td class="num">$3.75M</td><td class="num">100%</td></tr>
+        </tbody>
+      </table>
+
+      <p class="mt-24"><small>Capital is committed at close but called only as each store reaches site approval and SBA loan close. This protects the partner's IRR by avoiding pre-deployment cash drag.</small></p>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Per-store use within the $1.0M project</h3>
+      <table>
+        <thead><tr><th>Component</th><th class="num">$</th><th class="num">%</th></tr></thead>
+        <tbody>
+          <tr><td>Construction (TI, equipment, signage)</td><td class="num">$800K</td><td class="num">80%</td></tr>
+          <tr><td>Franchise fee (RBI)</td><td class="num">$50K</td><td class="num">5%</td></tr>
+          <tr><td>Pre-opening (training, soft launch)</td><td class="num">$70K</td><td class="num">7%</td></tr>
+          <tr><td>Working capital (3 months ops)</td><td class="num">$80K</td><td class="num">8%</td></tr>
+          <tr class="total"><td>Total project / store</td><td class="num">$1.0M</td><td class="num">100%</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="mt-32 mb-16">Capitalization stack — final state</h3>
+      <table>
+        <thead><tr><th>Source</th><th class="num">$</th><th class="num">%</th></tr></thead>
+        <tbody>
+          <tr><td>SBA 7(a) loans (25 × $850K)</td><td class="num">$21.25M</td><td class="num">85%</td></tr>
+          <tr><td>Sponsor equity (3 partners pari passu)</td><td class="num">~$0.75M</td><td class="num">3%</td></tr>
+          <tr><td>Capital partner equity</td><td class="num">~$3.00M</td><td class="num">12%</td></tr>
+          <tr class="total"><td>Total capital deployed</td><td class="num">$25.0M</td><td class="num">100%</td></tr>
+        </tbody>
+      </table>
+
+      <small class="mt-16" style="display:block">Sponsor / capital-partner split is illustrative pending term-sheet negotiation. Sponsors will inject the SBA-required 10% personal equity per store + co-guarantee; capital partner provides the balance with preferred-return mechanics.</small>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">14 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 15 — RISKS & MITIGANTS
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">14</div>
+    <div>
+      <div class="eyebrow">Risks &amp; Mitigants</div>
+      <h2>What could break the thesis — and how we've stress-tested it</h2>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th style="width:25%">Risk</th><th style="width:35%">Mechanism</th><th style="width:40%">Mitigant</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>AUV underperformance</strong></td>
+        <td>NJ/PA AUVs land below $1.188M US average; ramp is slower than projected.</td>
+        <td>Sensitivity model includes $1.0M downside (still produces positive equity returns at SBA leverage). KC store actuals will calibrate before lender close.</td>
+      </tr>
+      <tr>
+        <td><strong>Construction cost inflation</strong></td>
+        <td>QSR build-out costs rose ~15% 2022–2025; further inflation pushes per-store project &gt; $1.25M.</td>
+        <td>Master construction contract across multi-store buildout; equipment volume purchasing; ground-lease structure shields equity from real-estate price risk.</td>
+      </tr>
+      <tr>
+        <td><strong>SBA program changes</strong></td>
+        <td>Cap reductions, eligibility tightening, or franchise-directory delisting.</td>
+        <td>Conventional Path B (35% equity) is fully modeled and viable; sponsor commits to securing first 5 SBA loans before partner capital is fully drawn.</td>
+      </tr>
+      <tr>
+        <td><strong>Site availability</strong></td>
+        <td>NJ urban density makes drive-thru sites scarce; lease bidding wars with Wawa / Chick-fil-A / Starbucks.</td>
+        <td>Real-estate sourcing is the partnership's owned function (Rafael lead). 36-month forward pipeline maintained; site approval is RBI-gated, ensuring discipline.</td>
+      </tr>
+      <tr>
+        <td><strong>Labor cost / availability</strong></td>
+        <td>NJ minimum wage rising to $15.49 (2026), Hudson/Essex labor markets tight.</td>
+        <td>18% store-level EBITDA margin already assumes 27% labor as % of revenue — at the upper bound of QSR norms. Crew-management technology + cross-store scheduling reduce overhead per unit as network grows.</td>
+      </tr>
+      <tr>
+        <td><strong>Brand-level execution risk</strong></td>
+        <td>RBI changes US strategy, decommits from US growth, or executes poorly nationally.</td>
+        <td>Sponsor's existing operator relationship with RBI provides early signal. Partnership is contractually protected via Development Agreement once executed; territory rights survive corporate strategic shifts.</td>
+      </tr>
+      <tr>
+        <td><strong>Macro recession</strong></td>
+        <td>QSR coffee daypart historically resilient but not immune; ticket size compresses.</td>
+        <td>Tim Hortons positioning (premium-value, not premium) tends to gain share in downturns vs. Starbucks. Coffee-and-bake daypart is among the most defensive in QSR.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="citations">
+    <small>NJ minimum wage source: NJ Department of Labor 2026 schedule. Construction inflation: G4 Construction Management 2025; GC industry tracking. SBA program guidance: SBA.gov standard operating procedures (SOP 50 10).</small>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">15 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 16 — OPERATING PLAYBOOK
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">15</div>
+    <div>
+      <div class="eyebrow">Operating Playbook</div>
+      <h2>How the network runs at 25 stores</h2>
+    </div>
+  </div>
+
+  <div class="grid-3">
+    <div>
+      <h3 class="mb-16">Operations</h3>
+      <ul class="bullets">
+        <li>3 area managers (one per geographic cluster: Hudson/Essex · Passaic/Morris · Monroe PA).</li>
+        <li>Drive-thru speed-of-service target: &lt; 3:30.</li>
+        <li>Daily food-safety + cleanliness audits per RBI brand standard.</li>
+        <li>Centralized P&amp;L review weekly; same-store sales reviewed daily.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">People</h3>
+      <ul class="bullets">
+        <li>Crew-to-shift ratio of 4–6 per shift; 2 shifts AM, 1 PM.</li>
+        <li>In-store training program led by Lawrence Parkins (network trainer role).</li>
+        <li>Manager bench developed 6 months ahead of each new opening.</li>
+        <li>Performance comp tied to store-level EBITDA + quality scores.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Marketing</h3>
+      <ul class="bullets">
+        <li>RBI national + regional ad fund (4% of revenue) drives top-of-funnel.</li>
+        <li>Local store marketing (LSM) — schools, sports, churches, supermarket POS.</li>
+        <li>Hispanic-market localization in Passaic (43% Hispanic): bilingual signage, regional menu testing.</li>
+        <li>Loyalty integration via Tim Hortons US app — driver of repeat-frequency lift in mature markets.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rule-thin mt-32"></div>
+
+  <div class="grid-3 mt-32">
+    <div>
+      <h3 class="mb-16">Real estate</h3>
+      <ul class="bullets">
+        <li>Ground-lease preference; 10–15 year terms with 8–10% step-ups every 5 yr.</li>
+        <li>Site memo template aligned to RBI development standards.</li>
+        <li>Relationships with Northeast retail brokerage (Velocity Retail, Atlantic Capital Realty, KW Commercial) sourced through sponsor's existing network.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Supply chain</h3>
+      <ul class="bullets">
+        <li>RBI-mandated supply chain (Tims-approved distributors).</li>
+        <li>Northeast distribution hub serves NJ/PA — no special supply-chain build needed.</li>
+        <li>Coffee + baked goods: branded SKU adherence; 24-hr fresh-bake protocol.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Technology</h3>
+      <ul class="bullets">
+        <li>RBI POS (NCR / Toast hybrid per region).</li>
+        <li>Drive-thru AI ordering pilot (RBI brand-wide rollout 2026–27).</li>
+        <li>Network-level reporting via cloud BI; partnership office consolidates.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">16 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 17 — TERMS & STRUCTURE
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">16</div>
+    <div>
+      <div class="eyebrow">Terms &amp; Structure</div>
+      <h2>What we're proposing — open to discussion</h2>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <h3 class="mb-16">Structure</h3>
+      <table>
+        <tbody>
+          <tr><td>Vehicle</td><td>Multi-unit operating LLC — Delaware</td></tr>
+          <tr><td>Sponsor</td><td>Rodriguez · Parkins · Parkins (33.33% / 33.33% / 33.34%)</td></tr>
+          <tr><td>Capital partner</td><td>Preferred equity preferred; common considered</td></tr>
+          <tr><td>Total raise</td><td>$3.0M from capital partner (target)</td></tr>
+          <tr><td>Sponsor co-invest</td><td>$0.75M (sponsor equity injection across program)</td></tr>
+          <tr><td>SBA debt</td><td>$21.25M (per-store SBA 7(a))</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="mt-32 mb-16">Economics — illustrative</h3>
+      <table>
+        <tbody>
+          <tr><td>Preferred return</td><td>8% cumulative</td></tr>
+          <tr><td>Sponsor catch-up</td><td>50% to sponsor until 25/75 split</td></tr>
+          <tr><td>Promote / waterfall</td><td>75/25 thereafter (capital partner 75%)</td></tr>
+          <tr><td>Hold period</td><td>7 years (capital partner exit)</td></tr>
+          <tr><td>Sponsor commitment</td><td>10-yr operating commitment</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h3 class="mb-16">Governance</h3>
+      <ul class="bullets">
+        <li>Capital partner board observation right (not voting board seat unless 50%+).</li>
+        <li>Quarterly financial reporting (audited annual, reviewed quarterly).</li>
+        <li>Major-decision consent rights (lender selection, &gt;$1M capex deviations, RBI development agreement amendments).</li>
+        <li>Drag-along / tag-along on portfolio sale.</li>
+      </ul>
+
+      <h3 class="mt-32 mb-16">Exit</h3>
+      <ul class="bullets">
+        <li><strong>Primary path:</strong> sale of operating LLC to financial buyer (Sun Holdings / GPS Hospitality / Axum Capital comparable buyers).</li>
+        <li><strong>Secondary path:</strong> recapitalization with capital partner exit; sponsor continues operating.</li>
+        <li><strong>Tertiary path:</strong> sale to RBI itself (rare but precedented — Carrols 2024).</li>
+      </ul>
+
+      <div class="callout mt-32">
+        <div class="label">Open to feedback</div>
+        <p>Terms above are an opening proposal. We welcome partner-led structure refinement around preferred return, waterfall, and governance — the goal is alignment, not a fixed sheet.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">17 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 18 — NEXT STEPS
+============================================================ -->
+<div class="slide dark">
+  <div class="section-header">
+    <div class="section-num" style="color:rgba(250,246,238,0.5)">17</div>
+    <div>
+      <div class="eyebrow">Next Steps</div>
+      <h2>What happens after this conversation</h2>
+    </div>
+  </div>
+
+  <div class="grid-2 mt-32">
+    <div>
+      <h3 style="color:var(--sand)" class="mb-24">90-day path to first close</h3>
+      <ul class="clean">
+        <li><span class="marker" style="color:var(--sand)">01</span><span style="color:var(--sand)"><strong style="color:var(--red)">Week 1–2 ·</strong> Capital partner diligence kit shared (KC store financials, RBI franchisee letter of good standing, partner backgrounds, full financial model).</span></li>
+        <li><span class="marker" style="color:var(--sand)">02</span><span style="color:var(--sand)"><strong style="color:var(--red)">Week 3–4 ·</strong> Term-sheet negotiation. Lender intro (Live Oak Bank / Wells Fargo SBA / ReadyCapital).</span></li>
+        <li><span class="marker" style="color:var(--sand)">03</span><span style="color:var(--sand)"><strong style="color:var(--red)">Week 5–6 ·</strong> Definitive documents: LLC operating agreement, capital commitment agreement, SBA loan applications initiated for first three sites.</span></li>
+        <li><span class="marker" style="color:var(--sand)">04</span><span style="color:var(--sand)"><strong style="color:var(--red)">Week 7–10 ·</strong> RBI Multi-Unit Development Agreement formalized (territory + store count locked).</span></li>
+        <li><span class="marker" style="color:var(--sand)">05</span><span style="color:var(--sand)"><strong style="color:var(--red)">Week 11–13 ·</strong> First-close on capital. First three sites under LOI / lease.</span></li>
+        <li><span class="marker" style="color:var(--sand)">06</span><span style="color:var(--sand)"><strong style="color:var(--red)">Q4 2026 ·</strong> First store opens.</span></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="callout dark mb-24">
+        <div class="label" style="color:rgba(250,246,238,0.6)">What we ask from the partner</div>
+        <p style="color:var(--sand)">A diligence call within 14 days, a non-binding term sheet within 45 days, and capital commitment within 90 days. We're not running a competitive process; we're picking one partner.</p>
+      </div>
+
+      <div class="callout dark">
+        <div class="label" style="color:rgba(250,246,238,0.6)">What the partner gets from us</div>
+        <p style="color:var(--sand)">Full transparency on the existing KC store operating data, monthly reporting once funded, board observation, drag-along on exit, and a sponsor team that has skin in the game (10-year operating commitment).</p>
+      </div>
+
+      <div style="margin-top:48px;padding:28px;background:rgba(255,255,255,0.05);border-left:3px solid var(--red)">
+        <p style="color:var(--sand);font-family:'Spectral',serif;font-size:22px;font-style:italic;line-height:1.4">"This is not a pitch deck for a hypothetical opportunity. This is an operating partnership extending an active, performing Tim Hortons business into the densest geography in America."</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">18 / 19</span></div>
+</div>
+
+<!-- ============================================================
+SLIDE 19 — APPENDIX / CITATIONS
+============================================================ -->
+<div class="slide">
+  <div class="section-header">
+    <div class="section-num">A</div>
+    <div>
+      <div class="eyebrow">Appendix</div>
+      <h2>Sources &amp; citations</h2>
+    </div>
+  </div>
+
+  <div class="grid-2" style="font-size:11.5px">
+    <div>
+      <h3 class="mb-16" style="font-size:16px">RBI / Tim Hortons</h3>
+      <ul class="bullets">
+        <li><a href="https://www.rbi.com/English/news/news-details/2026/Restaurant-Brands-International-Inc--Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx">RBI Q4 2025 Results press release</a></li>
+        <li><a href="https://www.rbi.com/English/news/news-details/2025/Restaurant-Brands-International-Inc--Reports-Third-Quarter-2025-Results/default.aspx">RBI Q3 2025 Results press release</a></li>
+        <li><a href="https://www.qsrmagazine.com/story/tim-hortons-u-s-ready-to-unlock-the-future-after-breakthrough-year/">QSR Magazine — TH US Ready to Unlock the Future</a></li>
+        <li><a href="https://www.qsrmagazine.com/story/tim-hortons-delivers-strong-2025-as-sales-unit-growth-and-digital-hit-new-highs/">QSR Magazine — TH Strong 2025 Performance</a></li>
+        <li><a href="https://www.franchisetimes.com/issue-archive/2024/january/inside-the-u-s-restart-for-tim-hortons/article_ddd46352-9f5d-11ee-8b57-63ddadd6b77f.html">Franchise Times — Inside the US Restart for TH</a></li>
+        <li><a href="https://www.restaurantdive.com/news/rbi-appoints-bk-us-and-canada-coo-and-tim-hortons-us-president/651888/">Restaurant Dive — Glyptis appointed TH US president</a></li>
+        <li><a href="https://www.cnbc.com/2025/10/30/restaurant-brands-international-qsr-q3-2025-earnings.html">CNBC — RBI Q3 2025 earnings</a></li>
+        <li><a href="https://sharpsheets.io/blog/tim-hortons-franchises-costs-profits/">SharpSheets — TH Franchise FDD 2025</a></li>
+        <li><a href="https://www.franchisechatter.com/2025/07/27/tim-hortons-franchise-review-2025-costs-fees-news-average-revenues-and-or-profits/">FranchiseChatter — TH Franchise Review 2025</a></li>
+        <li><a href="https://www.vettedbiz.com/tim-hortons-franchise/">VettedBiz — TH Franchise 2025</a></li>
+        <li><a href="https://www.scrapehero.com/location-reports/Tim%20Hortons-USA/">ScrapeHero — TH US Locations</a></li>
+        <li><a href="https://locations.timhortons.com/en/locations-list/nj/">Tim Hortons NJ Locations</a></li>
+        <li><a href="https://ca.finance.yahoo.com/news/tim-hortons-franchise-profitability-improves-as-sales-remain-strong-170513400.html">Yahoo Finance — TH Franchise Profitability</a></li>
+      </ul>
+
+      <h3 class="mt-32 mb-16" style="font-size:16px">Demographics</h3>
+      <ul class="bullets">
+        <li><a href="http://censusreporter.org/profiles/05000US34017-hudson-county-nj/">Hudson County NJ — Census Reporter</a></li>
+        <li><a href="https://www.census.gov/quickfacts/essexcountynewjersey">Essex County NJ — Census QuickFacts</a></li>
+        <li><a href="https://data.census.gov/profile?g=050XX00US34031">Passaic County NJ — Census Bureau Profile</a></li>
+        <li><a href="http://censusreporter.org/profiles/05000US34027-morris-county-nj/">Morris County NJ — Census Reporter</a></li>
+        <li><a href="https://www.census.gov/quickfacts/fact/table/monroecountypennsylvania/PST045223">Monroe County PA — Census QuickFacts</a></li>
+        <li><a href="https://www.neilsberg.com/insights/hudson-county-nj-median-household-income-by-age/">Neilsberg — Hudson County 2025 HHI Update</a></li>
+        <li><a href="https://www.neilsberg.com/insights/essex-county-nj-median-household-income/">Neilsberg — Essex County 2025 HHI Update</a></li>
+        <li><a href="https://www.neilsberg.com/insights/morris-county-nj-median-household-income/">Neilsberg — Morris County 2025 HHI Update</a></li>
+        <li><a href="https://www.neilsberg.com/insights/monroe-county-pa-median-household-income/">Neilsberg — Monroe County PA 2025 HHI Update</a></li>
+        <li><a href="https://datausa.io/profile/geo/passaic-county-nj">Data USA — Passaic County demographics</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-16" style="font-size:16px">Competitive landscape</h3>
+      <ul class="bullets">
+        <li><a href="https://vinepair.com/articles/dunkin-locations-state-map/">VinePair — Dunkin' by State</a></li>
+        <li><a href="https://www.locationscloud.com/intelligence-reports/dunkin-donuts-usa/">LocationsCloud — Dunkin' US</a></li>
+        <li><a href="https://www.scrapehero.com/location-reports/Starbucks-USA/">ScrapeHero — Starbucks US Locations</a></li>
+        <li><a href="https://www.phillyvoice.com/wawa-central-pennsylvania-expansion-berks-lancaster-sheetz-rivalry/">PhillyVoice — Wawa Central PA Expansion</a></li>
+        <li><a href="https://www.cspdailynews.com/company-news/wawa-add-40-new-stores-central-pennsylvania-2029">CSP Daily News — Wawa 40 New Central PA Stores</a></li>
+        <li><a href="https://vista.today/2025/12/sheetz-store-wawa-chester-county/">Vista Today — Sheetz / Wawa Chester County</a></li>
+      </ul>
+
+      <h3 class="mt-32 mb-16" style="font-size:16px">Traffic</h3>
+      <ul class="bullets">
+        <li><a href="https://www.nj.gov/transportation/refdata/roadway/traffic.shtm">NJDOT Traffic Volume Counts</a></li>
+        <li><a href="https://share-open-data-njtpa.hub.arcgis.com/datasets/NJDOT::new-jersey-annual-average-daily-traffic-2/about">NJ Annual Average Daily Traffic — NJTPA / NJDOT</a></li>
+        <li><a href="https://gis.penndot.pa.gov/BPR_PDF_FILES/MAPS/Traffic/Traffic_Volume/County_Maps/Monroe_tv.pdf">PennDOT Monroe County Traffic Volume PDF</a></li>
+        <li><a href="https://www.panynj.gov/bridges-tunnels/en/traffic---volume-information---b-t.html">PANYNJ Bridges &amp; Tunnels Traffic</a></li>
+        <li><a href="https://www.panynj.gov/content/dam/bridges-tunnels/pdfs/traffic-e-zpass-usage-2024.pdf">PANYNJ 2024 Monthly Traffic PDF</a></li>
+      </ul>
+
+      <h3 class="mt-32 mb-16" style="font-size:16px">Construction &amp; financing</h3>
+      <ul class="bullets">
+        <li><a href="https://www.g4cm.com/insights/cost-to-build-a-quick-service-restaurant-in-2025">G4CM — Cost to Build a QSR in 2025</a></li>
+        <li><a href="https://blog.eb3construction.com/construction/food-beverage/qsr-construction/">EB3 Construction — QSR Construction Overview</a></li>
+        <li><a href="https://westwoodnetlease.com/properties-1/fast-food-qsr/">Westwood Net Lease — Fast Food / QSR</a></li>
+        <li><a href="https://www.sba.gov/funding-programs/loans/7a-loans">SBA 7(a) Loan Program</a></li>
+        <li><a href="https://www.sba.gov/document/support-sba-franchise-directory">SBA Franchise Directory</a></li>
+      </ul>
+
+      <div class="callout mt-32">
+        <div class="label">Disclaimer</div>
+        <p style="font-size:11px">All forward-looking statements are based on publicly available data and operator-provided information. Returns illustrative; not a guarantee. Investment in private operating partnerships involves risk of loss. Recipients should conduct independent diligence.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer"><span>TH NJ + PA · Capital Partner Pitch</span><span class="slide-num">19 / 19</span></div>
+</div>
+
+</div>
+</body>
+</html>
